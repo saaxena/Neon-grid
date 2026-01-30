@@ -393,7 +393,7 @@ export default NeonGrid;`;
           
           <div className="flex items-center gap-4">
             <motion.button
-              onClick={() => handleCopy('https://github.com/yourusername/sonnet-ui', 'code')}
+              onClick={() => handleCopy('https://github.com/saaxena', 'code')}
               className={`text-sm flex items-center gap-1 px-3 py-1.5 rounded-full ${darkMode ? 'text-gray-300 hover:text-white' : 'text-gray-600 hover:text-gray-900'}`}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
