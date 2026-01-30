@@ -24,3 +24,9 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Background Patterns */
+.bg-grid-pattern {
+  background-image: radial-gradient(rgba(99, 102, 241, 0.6) 1px, transparent 1px);
+  background-size: 20px 20px;
+}

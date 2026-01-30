@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+use your maximum ui/ux skills and frontend engineering design skills 
+use your full potential of tailwind css, framermotion ,react ,nextjs and typpes script
+
+we ared designing a component which we will display in a page justlike a ui library exa - shadcn or magicui show their component on a page the component should be independent of page code and should be reusable like any component in a ui library have . the page code and component code should be independent of eachother .
+
+component to be designed - 
+
+A 3d card with beautiful 3d immersive effect or animation when hovered  gives a 3d immersion effect like coming out of screen 3d on all 360 degrees the 3d animation should be smooth beautiful lightweigh and trendy . additionally the 3d cards should have 4k resolution image and dynamic sizing which can be increased or decreased from all side the image should have a text with a subheading on card bottom the text will have a typewritter effect and the whle card willhave a shining and glowy effect and the fonts used should be very beautiful and animated and glowy . making aesthetic card appeareance . The component is completely independent of the page it's displayed on and can be reused across your application, just like components in UI libraries such as shadcn or Magic UI.
+You can access the development server at http://localhost:3000 to see your component in action.
